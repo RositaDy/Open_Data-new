@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+  }
+  
+  .navbar {
+    background-color: #0C275E; /* Warna latar belakang */
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Efek bayangan */
+    position: fixed; /* Membuat navbar tetap di posisi teratas */
+    top: 0; /* Posisi teratas halaman */
+    left: 0; /* Rata kiri halaman */
+    width: 100%; /* Navbar meregang sepanjang lebar halaman */
+    z-index: 1000; /* Memastikan navbar selalu di atas elemen lain */
+
+      
+  }
+  
+  .logo {
+    margin-left: 100px;
+    margin-right: 100px;
+    width: 150px;
+    height: auto;
+    font-size: 30px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .nav-links {
+    margin-top: 23px;
+    margin-right: 100px;
+    float: inline-end;
+    align-items: right;
+    justify-content: center;
+  }
+  
+  .nav-links a {
+    color: #ffffff; /* Warna teks tautan */
+    text-decoration: none;
+    margin-left: 20px;
+  }
+  
+  .nav-links a:hover {
+    color: #649CFF; /* Warna teks tautan saat dihover */
+  }
+  
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 24px;
+    /* styling lainnya */
+}
+
+.navbar-nav {
+    list-style-type: none;
+    display: flex;
+}
+
+.navbar-nav li {
+    padding: 0 16px;
+}
+
+.navbar-nav a {
+    color: white;
+    text-decoration: none;
+    /* styling lainnya */
+}

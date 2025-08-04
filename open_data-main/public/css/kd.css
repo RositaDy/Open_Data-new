@@ -1,0 +1,200 @@
+:root {
+    --c-dark: #202020;
+    --c-blue: #173368;
+    --c-purple: #4361ee;
+    --c-grey: #a1a1a1;
+  }
+  .c-purple {
+    color: var(--c-purple);
+  }
+  .c-grey {
+    color: var(--c-grey);
+  }
+  .box-shadow {
+    box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.071);
+  }
+  .radius-1 {
+    border-radius: 10px;
+  }
+  .radius-2 {
+    border-radius: 20px;
+  }
+  .radius-3 {
+    border-radius: 30px;
+  }
+  .c-blue {
+    color: var(--c-blue);
+  }
+  .c-dark {
+    color: var(--c-dark);
+  }
+  .bg-purple {
+    background-color: var(--c-purple);
+  }
+  .bg-blue {
+    background-color: var(--c-blue);
+  }
+  .bg-dark {
+    background-color: var(--c-dark);
+  }
+  .pagination .active > .page-link {
+    background-color: #173368 !important;
+    color: white;
+  }
+  .pagination .page-link {
+    color: #173368;
+  }
+
+  .pagination {
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  
+  .pagination .page-link {
+    color: #173368;
+  }
+  
+  .pagination .page-item.active .page-link {
+    font-weight: bold;
+    background-color: #173368;
+    color: white;
+  }
+  
+  .pagination .page-item.disabled .page-link {
+    pointer-events: none;
+  }
+  
+  .login {
+    background-image: linear-gradient(90deg, #4485E0 0, #CC66E8);
+    border-radius: 6px;
+    padding: 0.6rem 1rem !important;
+  }
+  nav .active {
+    background-color: rgba(67, 97, 238, 0.3);
+    border-radius: 2rem;
+    color: white !important;
+    padding: 0.6rem 1.6rem !important;
+  }
+  nav {
+    background-color: var(--c-blue);
+  }
+  nav a.nav-link {
+    color: white;
+    margin: 10px;
+    align-self: center;
+  }
+  nav a.nav-link:hover {
+    color: white;
+  }
+  .logo-web {
+    width: 130px;
+  }
+  
+  /* home */
+  .search {
+    position: relative;
+  }
+  .search input {
+    padding: 10px 20px;
+    width: 280px;
+    border-radius: 50px;
+    border: none;
+    background-color: white;
+  }
+  .search img {
+    position: absolute;
+    height: 30px;
+    margin-top: 7px;
+    margin-left: -40px;
+  }
+  #header {
+    background-color: #c4d2dc;
+    height: 100vh;
+  }
+  #count {
+    margin-top: 0px;
+  }
+  #about,
+  #organisasi,
+  #dataset,
+  footer {
+    margin-top: 100px;
+  }
+  .owl-carousel .item {
+    padding: 20px;
+    text-decoration: none; 
+    color: black; 
+  }
+  .owl-carousel img {
+    margin-bottom: 10px;
+  }
+  .btn-main {
+    background-image: linear-gradient(90deg, #4485E0 0, #CC66E8);
+    box-shadow: 6px 8px 8px rgba(0, 0, 0, 0.2);
+    padding: 10px 20px;
+    color: white;
+    text-transform: none;
+    text-decoration: none;
+    width: 300px;
+    text-align: center;
+    border-radius: 50px;
+  }
+  #organisasi .caption {
+    position: absolute;
+    bottom: 45px;
+    padding-left: 50px;
+  }
+  #organisasi .banner-image {
+    position: relative;
+  }
+  /* home */
+  
+  /* organisasi */
+  #headerOrganisasi {
+    padding-top: 30px;
+    height: 60vh;
+  }
+  /* end organisasi */
+  
+  /* Ketegori */
+  #headerKategori {
+    padding-top: 50px;
+    height: 60vh;
+  }
+  /* end Ketegori */
+  
+  /* dataset */
+  #content .container {
+    background-color: white;
+    margin-top: 50px;
+    border-radius: 10px;
+    box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.071);
+  }
+  #content .row.p-3 {
+        text-decoration: none; 
+        color: black; 
+      
+  }
+  /* end dataset */
+  
+  @media (min-width: 992px) {
+    .search input {
+      width: 400px;
+    }
+    .logo-web {
+      width: 180px;
+    }
+    #headerOrganisasi {
+      padding-top: 40px;
+      height: 70vh;
+    }
+    #headerKategori {
+      padding-top: 30px;
+      height: 60vh;
+    }
+    #count {
+      margin-top: -60px;
+    }
+  }
+  
